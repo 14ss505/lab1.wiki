@@ -1,6 +1,7 @@
     本项目在原来代码基础上新增两个功能：新增饮料Decaf Mocha；增加新尺寸Grant。完成后，总体上可以实现根据输入的饮料种类、尺寸、配料输出对应的饮料价格的功能。并且项目增加了所有子类功能的相对完全的单元测试，并且重构了项目的代码。
     更改后的UML图如下：
-
+![My Unicorn](https://github.com/14ss505/lab1/tree/YeatsMar/Lab1/pic/1.jpg)
+https://github.com/14ss505/lab1/tree/YeatsMar/Lab1/pic
 
 
 一.重构代码时发现的问题和感悟：
